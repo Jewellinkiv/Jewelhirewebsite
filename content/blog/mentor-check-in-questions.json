@@ -1,0 +1,10 @@
+{
+  "slug": "mentor-check-in-questions",
+  "title": "Give onboarding mentors a useful check-in structure",
+  "category": "Team development",
+  "answer": "A mentor check-in should identify what the employee tried, what they understood, where they needed help, and what to practice next. Specific questions create better evidence than asking whether everything is going well.",
+  "description": "A mentor check-in should identify what the employee tried, what they understood, where they needed help, and what to practice next.",
+  "body": "## Ask about a recent task\n\nChoose a real or supervised practice example. Ask the employee to describe the goal, the steps they took, and the point where they were uncertain. This helps the mentor identify whether the gap concerns knowledge, process, or confidence using the available support.\n\nDo not turn every check-in into a test. The employee needs a practical place to ask questions before a misunderstanding affects a customer.\n\n## Add the mentor’s observation\n\nDescribe an observed behavior and its effect. “You confirmed the requested update before ending the conversation” is more useful than “good customer service.” Where a correction is needed, identify the next action the employee can practice.\n\n[JewelHire](https://jewelhire.com/) supports the onboarding workflow. A named mentor and a regular review point make that workflow concrete.\n\n## Keep the next step small\n\n- One skill to repeat.\n- One situation that requires help.\n- One person who can provide that help.\n- One time to review progress.\n\n## Connect practice with the right tool\n\n[JewelLink](https://www.jewellink.com/) can support learning and roleplay between check-ins. Practice in [Linkd](https://linkd.com/) should use the store's approved training approach. The mentor's role is to connect these activities with observable readiness, rather than assuming software access or lesson completion proves independent capability.",
+  "status": "scheduled",
+  "publishAt": "2027-02-17T11:00:00-06:00"
+}

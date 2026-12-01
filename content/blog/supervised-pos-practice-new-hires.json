@@ -1,0 +1,10 @@
+{
+  "slug": "supervised-pos-practice-new-hires",
+  "title": "Prepare new hires for POS work with supervised practice",
+  "category": "Onboarding",
+  "answer": "POS onboarding should teach the transaction workflow, customer context, and escalation boundaries through approved practice. Access to the system is separate from readiness to complete real transactions independently.",
+  "description": "POS onboarding should teach the transaction workflow, customer context, and escalation boundaries through approved practice.",
+  "body": "## Choose a realistic practice scenario\n\nUse fictional customer and item data in an approved demonstration or training environment. A simple sale can introduce customer selection, item review, totals, and the final completion step. Add complexity only after the employee understands the basic sequence.\n\n[Linkd](https://linkd.com/) supports jewelry POS and store operations. The training owner should use the current interface and the store's actual process, including when to pause and ask a supervisor.\n\n## Explain what must be verified\n\nA learner should understand why they check the customer, items, and totals rather than memorize where buttons appear. Discuss what to do when a detail is uncertain or an unexpected result appears.\n\nDo not use live charges or customer changes as casual practice. Choose the environment and supervision appropriate to the task.\n\n## Observe the handoff as well as the sale\n\n- Can the employee explain the next customer step?\n- Do they know when a service or pickup needs review?\n- Can they identify an incomplete transaction?\n- Do they ask for help at the right moment?\n\n## Record readiness in the onboarding plan\n\n[JewelHire](https://jewelhire.com/) can coordinate the preparation process. [JewelLink](https://www.jewellink.com/) learning can reinforce communication skills around the transaction. Keep a concise record of demonstrated work and remaining practice needs before expanding independent responsibilities.",
+  "status": "scheduled",
+  "publishAt": "2027-02-19T11:00:00-06:00"
+}

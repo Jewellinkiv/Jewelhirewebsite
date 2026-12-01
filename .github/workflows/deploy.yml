@@ -27,5 +27,6 @@ jobs:
 
       - run: npm ci
       - run: npm run test:guided-demo-marketing
+      - run: npm run test:journal
       - run: npm run build:marketing
       - run: npm audit --audit-level=moderate

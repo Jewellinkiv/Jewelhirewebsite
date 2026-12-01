@@ -1,0 +1,10 @@
+{
+  "slug": "hiring-pipeline-stage-meaning",
+  "title": "Give every hiring pipeline stage a clear meaning",
+  "category": "Hiring operations",
+  "answer": "Pipeline stages should represent a shared understanding of where an applicant stands. Define the entry condition, next action, and exit condition so a stage change reflects progress rather than activity alone.",
+  "description": "Pipeline stages should represent a shared understanding of where an applicant stands.",
+  "body": "## Define stages with the team\n\nTwo managers may use “interview” differently: one means invited, another means completed. That difference makes the pipeline difficult to interpret. Agree on the meaning of each stage and document any scheduling detail separately where appropriate.\n\n[JewelHire](https://jewelhire.com/) provides a recruiting pipeline. Its value depends on the team maintaining records that match the actual process.\n\n## Add the missing next action\n\nA stage is a summary, not a complete work instruction. For an active applicant, record the next action and its owner. “Awaiting candidate availability” is more useful than leaving the record in an interview stage without explanation.\n\n- What event put the applicant here?\n- What must happen before they move forward?\n- Who is responsible for that event?\n- When should the record be reviewed again?\n\n## Review stalled records thoughtfully\n\nA record that has not moved may reflect a scheduling problem, a missing review, or a candidate who no longer wishes to continue. Do not infer the reason from elapsed time alone. Check the communication history and close the loop appropriately.\n\n## Use a consistent operating habit\n\nThe same distinction between status and next action matters in [Linkd](https://linkd.com/) service workflows. Hiring has a different purpose, but both benefit from records that accurately describe the work. Avoid moving applicants merely to make the board look cleaner.",
+  "status": "scheduled",
+  "publishAt": "2026-12-25T11:00:00-06:00"
+}

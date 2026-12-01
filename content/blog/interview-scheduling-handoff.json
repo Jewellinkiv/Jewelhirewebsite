@@ -1,0 +1,10 @@
+{
+  "slug": "interview-scheduling-handoff",
+  "title": "Make interview scheduling a reliable handoff",
+  "category": "Hiring operations",
+  "answer": "An interview scheduling handoff should include the candidate, role, format, participants, preparation, and contact owner. A calendar entry alone rarely gives everyone enough context to conduct a useful interview.",
+  "description": "An interview scheduling handoff should include the candidate, role, format, participants, preparation, and contact owner.",
+  "body": "## Confirm the conversation being scheduled\n\nClarify whether this is an initial discussion, a role scenario, or a final review. The candidate and interviewers should understand the purpose before they arrive. Include the correct location or meeting details and a contact for practical questions.\n\nAvoid sending an exercise without explaining how it fits into the process. Surprises make it harder to distinguish preparation issues from job-related evidence.\n\n## Prepare the interviewer separately\n\nThe internal brief should summarize relevant application information, unresolved questions, and the responsibilities being assessed. Keep it concise enough to read before the meeting. Do not include speculative labels that could replace the interviewer's own evidence gathering.\n\nIn [JewelHire](https://jewelhire.com/), connect scheduling work with the applicant's current stage and next action.\n\n## Decide who closes the loop\n\n- Who confirms the arrangements?\n- Who records the interview evidence?\n- Who communicates the next step?\n- What happens if a participant needs to reschedule?\n\nAssign these tasks explicitly rather than assuming the person who created the meeting owns all of them.\n\n## Make preparation reusable\n\n[JewelLink](https://www.jewellink.com/) is not needed to schedule an interview. Its appointment-preparation principles offer a useful parallel: context should reach the person conducting the conversation. Keep recruiting information in the appropriate hiring workflow and share only what that interviewer needs.",
+  "status": "scheduled",
+  "publishAt": "2026-12-30T11:00:00-06:00"
+}

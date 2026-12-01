@@ -11,3 +11,5 @@ await cp(source, marketingOutput, { recursive: true });
 await cp(resolve(source, "index.html"), resolve(output, "index.html"));
 
 console.log("Built static JewelHire marketing site in dist/.");
+
+await import('./build-journal.mjs');

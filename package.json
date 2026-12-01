@@ -115,7 +115,10 @@
     "qa:security:live": "node scripts/security-release-audit.mjs",
     "qa:signup-policy": "node scripts/signup-policy-audit.mjs",
     "qa:live": "node scripts/qa-live.mjs",
-    "qa:live:headed": "node scripts/qa-live.mjs --headed"
+    "qa:live:headed": "node scripts/qa-live.mjs --headed",
+    "test:journal": "node --test tests/journal.test.mjs",
+    "build:journal": "npm run build:marketing",
+    "deploy:journal": "npm run build:journal && npm run test:journal && npx --yes wrangler@4.169.0 pages deploy dist --project-name jewelhire --branch main"
   },
   "dependencies": {
     "@types/pg": "^8.20.0",

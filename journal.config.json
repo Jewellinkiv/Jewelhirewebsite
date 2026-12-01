@@ -1,0 +1,19 @@
+{
+  "key": "jewelhire",
+  "name": "JewelHire",
+  "origin": "https://jewelhire.com",
+  "accent": "#3364ce",
+  "light": "#eaf0ff",
+  "headline": "Build the team behind<br>every great store.",
+  "description": "Practical guides to jewelry retail hiring, candidate experience, interviews, assessments, onboarding, and team development.",
+  "role": "Hiring, assessments, and onboarding for jewelry retail teams.",
+  "seoTitle": "Jewelry Hiring, Assessment & Onboarding",
+  "cadence": "Wednesdays and Fridays at 11 a.m. Central",
+  "logo": "/journal-assets/jewelhire-logo.svg",
+  "icon": "/journal-icon.svg",
+  "image": "/marketing/assets/product-captures/recruiting-pipeline.jpg",
+  "demo": "https://app.jewelhire.com/guided-demo",
+  "legal": "https://app.jewelhire.com/terms",
+  "source": "public/marketing",
+  "socialImage": "/journal-assets/social.png"
+}

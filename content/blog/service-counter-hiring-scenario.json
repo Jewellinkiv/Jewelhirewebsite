@@ -1,0 +1,10 @@
+{
+  "slug": "service-counter-hiring-scenario",
+  "title": "Assess service counter judgment with a jewelry repair scenario",
+  "category": "Interviews",
+  "answer": "A repair-counter interview scenario should examine how a candidate clarifies the request, handles uncertainty, and arranges the next update. It should not reward an unsupported promise about price or completion time.",
+  "description": "A repair-counter interview scenario should examine how a candidate clarifies the request, handles uncertainty, and arranges the next update.",
+  "body": "## Set a bounded fictional situation\n\nA customer brings in a bracelet with a loose clasp and wants it ready for a family event. The piece has not yet been assessed. Ask the candidate to describe the conversation and the information they would record.\n\nThe exercise does not require the candidate to diagnose a repair beyond their expertise. It explores whether they recognize the need for assessment and can explain the process clearly.\n\n## Look for relevant behaviors\n\nA useful response clarifies the requested work and event date, avoids making an unverified commitment, identifies the next responsible person, and explains how the customer will receive an update.\n\nRecord the evidence in the [JewelHire](https://jewelhire.com/) hiring process. Use the same core scenario and criteria for candidates being considered for the same role.\n\n## Ask what happens when plans change\n\nIntroduce one follow-up: the assessment reveals additional work. Ask how the candidate would prepare the customer update and what must be verified first. This tests the handoff without turning the scenario into a technical repair examination.\n\n## Connect the finding to onboarding\n\n[Linkd](https://linkd.com/) provides the service workflow context, and [JewelLink](https://www.jewellink.com/) can support customer communication practice. A candidate who identifies the right boundary may still need software training. Keep that distinction clear when deciding the next hiring step.",
+  "status": "scheduled",
+  "publishAt": "2027-02-24T11:00:00-06:00"
+}

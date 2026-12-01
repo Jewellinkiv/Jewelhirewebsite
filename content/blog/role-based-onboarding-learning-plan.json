@@ -1,0 +1,10 @@
+{
+  "slug": "role-based-onboarding-learning-plan",
+  "title": "Create onboarding learning plans by role, not by course count",
+  "category": "Onboarding",
+  "answer": "A role-based learning plan connects each learning activity to a responsibility and an observable practice step. Course completion is useful progress information, but it should not be the only evidence of readiness.",
+  "description": "A role-based learning plan connects each learning activity to a responsibility and an observable practice step.",
+  "body": "## Begin with the responsibilities\n\nA sales associate, service coordinator, and store manager do not need the same first-week sequence. Use the role brief to identify the work each person must understand and the dependencies between tasks.\n\nFor example, a new associate should know how to ask for help before being placed in a scenario requiring an exception decision.\n\n## Pair learning with application\n\nAfter a product lesson, ask the employee to explain the relevant concept to a mentor. After a workflow demonstration, ask them to perform a supervised practice task and explain the next handoff.\n\n[JewelHire](https://jewelhire.com/) can support the onboarding process, while [JewelLink](https://www.jewellink.com/) provides team learning and practice context. Keep the plan connected to store work rather than using a course library as a checklist without priorities.\n\n## Record the next learning need\n\n- Responsibility being developed.\n- Learning or demonstration completed.\n- Practice evidence observed.\n- Remaining question and follow-up owner.\n\nThe record should make the next coaching conversation easier, not become a second full personnel file.\n\n## Revisit the sequence\n\nIf the employee demonstrates readiness sooner in one area, shift attention to the next useful skill. If a gap remains, provide focused practice rather than repeating an entire course automatically. [Linkd’s journal](https://linkd.com/blog) offers operational workflow context that can help a mentor choose realistic practice examples.",
+  "status": "scheduled",
+  "publishAt": "2027-02-12T11:00:00-06:00"
+}

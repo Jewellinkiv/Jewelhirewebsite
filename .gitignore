@@ -32,3 +32,8 @@ app/dev-login/
 # local migration secrets + scratch plans
 scripts/.migrate.env
 scripts/bubble-course-plan.json
+
+# Scheduled journal build output
+dist/
+functions/_lib/journal-data.mjs
+.wrangler/
