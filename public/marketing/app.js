@@ -68,3 +68,15 @@ const observer = new IntersectionObserver((entries) => {
   });
 }, { threshold: 0.12 });
 revealItems.forEach((item) => observer.observe(item));
+
+const overviewVideo = document.querySelector('#jewelhire-overview');
+const overviewPlay = document.querySelector('.overview-play');
+
+if (overviewVideo && overviewPlay) {
+  overviewPlay.hidden = false;
+  overviewPlay.addEventListener('click', () => {
+    overviewVideo.play().catch(() => { overviewPlay.hidden = false; });
+  });
+  overviewVideo.addEventListener('play', () => { overviewPlay.hidden = true; });
+  overviewVideo.addEventListener('ended', () => { overviewPlay.hidden = false; });
+}
