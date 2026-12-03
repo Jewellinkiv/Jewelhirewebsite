@@ -48,7 +48,7 @@ test('published article has visible content, matching schema, canonical, summary
   const r=render('/blog/'+a.slug+'/',end);assert.equal(r.status,200);const html=await r.text();
   const graph=JSON.parse(html.match(/<script type="application\/ld\+json">([^]*?)<\/script>/)[1])['@graph'];const post=graph.find(n=>n['@type']==='BlogPosting');
   assert.equal(post.headline,a.title);assert.equal(post.abstract,a.answer);assert.equal(post.datePublished,a.publishAt);assert.equal(post.mainEntityOfPage,config.origin+'/blog/'+a.slug+'/');assert.equal(post.author.name,config.name+' Editorial Team');
-  assert.ok(html.includes('At a glance'));assert.ok(html.includes('In this guide'));assert.match(html,/rel="canonical"/);
+  assert.ok(html.includes('At a glance'));assert.ok(!html.includes('In this guide'));assert.match(html,/rel="canonical"/);
   for(const url of ['https://linkd.com/blog','https://www.jewellink.com/blog/','https://www.countretail.com/blog/','https://jewelhire.com/blog/'])assert.ok(html.includes(url));
  }
 });
