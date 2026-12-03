@@ -3,7 +3,9 @@ import assert from 'node:assert/strict';
 import {readFile,readdir,access} from 'node:fs/promises';
 import {published,renderJournal,renderSitemap,renderLlms,cards,bodyHTML} from '../functions/_lib/journal.mjs';
 const config=JSON.parse(await readFile('journal.config.json','utf8'));
-const articles=await Promise.all((await readdir('content/blog')).filter(f=>f.endsWith('.json')).map(async f=>JSON.parse(await readFile('content/blog/'+f,'utf8'))));
+const allArticles=await Promise.all((await readdir('content/blog')).filter(f=>f.endsWith('.json')).map(async f=>JSON.parse(await readFile('content/blog/'+f,'utf8'))));
+const articles=allArticles.filter(a=>a.series!=='JewelLink Journal Winter 2027');
+const holiday=allArticles.filter(a=>a.series==='JewelLink Journal Winter 2027');
 const legacy=JSON.parse(await readFile('content/legacy-articles.json','utf8'));
 const base=await readFile('content/base-sitemap.xml','utf8');
 const ordered=[...articles].sort((a,b)=>Date.parse(a.publishAt)-Date.parse(b.publishAt));
@@ -69,4 +71,22 @@ test('build keeps future source and private Worker data out of public assets',as
  const html=await readFile('dist/index.html','utf8');assert.ok(html.includes('data-journal-latest'));assert.ok(!html.includes(ordered[1].answer));
  await access('dist/journal-assets/social.png');await access('dist/journal.css');
  const routes=JSON.parse(await readFile('dist/_routes.json','utf8'));for(const path of ['/','/blog','/blog/*','/sitemap.xml','/llms.txt','/api/*'])assert.ok(routes.include.includes(path));
+});
+
+
+test('holiday Journal editions have public photos, attribution, working discovery and fictional store examples',async()=>{
+ assert.equal(holiday.length,config.key==='jewellink'?2:1);
+ assert.equal(new Set(allArticles.map(a=>a.slug)).size,allArticles.length);
+ for(const a of holiday){
+  assert.equal(a.status,'published');assert.ok(a.body.split(/\s+/).length>=500);
+  assert.doesNotMatch(a.body,/Sissy|Little Rock|AAMINA|ISRAEL ROMERO|Lorem ipsum/i);
+  assert.match(a.sourceCredit,/William Jones IV/);assert.ok(a.body.includes(a.sourceCredit));
+  assert.match(a.image,/^\/journal-assets\/holiday\/[a-z0-9-]+\.jpg$/);await access('.'+a.image);
+  const html=await renderJournal(req('/blog/'+a.slug+'/'),config,allArticles,legacy,Date.parse(a.publishAt)).text();
+  assert.ok(html.includes('src="'+a.image+'"'));assert.ok(html.includes('alt="'+a.imageAlt+'"'));
+  assert.ok(html.includes('Get the full Journal'));assert.ok(html.includes('request-journal'));
+  const graph=JSON.parse(html.match(/<script type="application\/ld\+json">([^]*?)<\/script>/)[1])['@graph'];
+  assert.deepEqual(graph.find(n=>n['@type']==='BlogPosting').image,[config.origin+a.image]);
+  for(const output of [renderSitemap(config,allArticles,base,Date.parse(a.publishAt)),renderJournal(req('/blog/feed.xml'),config,allArticles,legacy,Date.parse(a.publishAt))])assert.ok((await output.text()).includes(a.slug));
+ }
 });
