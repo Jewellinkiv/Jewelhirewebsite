@@ -9,8 +9,8 @@ function listing(show, now) {
     timeZone: "UTC",
   }).formatRange(new Date(show.start), new Date(show.end));
   return `<article id="${show.id}">
-   <div class="date">${date}</div>
-   <div class="details"><h2>${show.name}</h2><p>${show.city}${show.venue ? " &nbsp;·&nbsp; " + show.venue : ""}</p>
+   <div class="show-logo"><img src="/marketing/assets/show-logos/${show.logo}" alt=""></div>
+   <div class="details"><div class="date">${date}</div><h2>${show.name}</h2><p>${show.city}${show.venue ? " &nbsp;·&nbsp; " + show.venue : ""}</p>
    <a href="${show.url}" target="_blank" rel="noopener">Show details <span aria-hidden="true">↗</span></a></div>
    ${
      days.length
@@ -43,8 +43,8 @@ export function schedule(now = new Date()) {
  <title>2027 Trade Shows &amp; Appointments | ${name}</title>
  <meta name="description" content="Find ${name} at 2027 jewelry trade shows and request a one-on-one appointment with our team.">
  <link rel="canonical" href="${origin}/shows">
- <link rel="stylesheet" href="/marketing/assets/shows-2027.css">
- <script defer src="/marketing/assets/shows-2027.js"></script>
+ <link rel="stylesheet" href="/marketing/assets/shows-2027.css?v=logos">
+ <script defer src="/marketing/assets/shows-2027.js?v=logos"></script>
  </head><body style="--accent:${accent}">
  <header><div class="wrap"><a href="/" class="brand"><img src="${logo}" alt="${name} home"></a>
  <nav><a href="/">Home</a><a href="${demo}">Explore ${name} <span aria-hidden="true">→</span></a></nav></div></header>
@@ -57,7 +57,7 @@ export function schedule(now = new Date()) {
  <footer>Can’t make a show? <a href="${demo}">Explore ${name} online →</a></footer></div></main>
  <dialog aria-labelledby="title" aria-describedby="place">
  <button type="button" class="close" aria-label="Close">×</button>
- <strong>2027 appointment request</strong><h2 id="title"></h2><p id="place"></p>
+ <div class="request-heading"><strong>2027 appointment request</strong><div class="show-logo"></div></div><h2 id="title"></h2><p id="place"></p>
  <form method="post" action="/api/show-appointment">
  <div class="pair"><label>Preferred day<select name="day" required></select></label>
  <label>Local time<select name="time" required>${times.map((t) => "<option>" + t + "</option>").join("")}</select></label></div>

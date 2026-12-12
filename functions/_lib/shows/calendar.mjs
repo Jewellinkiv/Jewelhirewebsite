@@ -7,6 +7,7 @@ const ijo = "https://www.ijo.com/events";
 export const shows = [
   {
     id: "centurion-arizona",
+    logo: "centurion.webp",
     name: "Centurion Arizona",
     city: "Phoenix, AZ",
     venue: "Arizona Biltmore",
@@ -17,6 +18,7 @@ export const shows = [
   },
   {
     id: "rjo-winter",
+    logo: "rjo.svg",
     name: "RJO Winter Buying Show",
     city: "Grapevine, TX",
     venue: "Gaylord Texan",
@@ -27,6 +29,7 @@ export const shows = [
   },
   {
     id: "leading-spring",
+    logo: "leading.png",
     name: "Leading Jewelers Guild Spring Show",
     city: "Sarasota, FL",
     start: "2027-03-01",
@@ -36,6 +39,7 @@ export const shows = [
   },
   {
     id: "ijo-spring",
+    logo: "ijo.svg",
     name: "IJO Spring Conference",
     city: "Charlotte, NC",
     venue: "Charlotte Convention Center",
@@ -46,6 +50,7 @@ export const shows = [
   },
   {
     id: "luxury",
+    logo: "luxury.png",
     name: "Luxury at JCK",
     city: "Las Vegas, NV",
     venue: "The Venetian",
@@ -56,6 +61,7 @@ export const shows = [
   },
   {
     id: "jck",
+    logo: "jck.png",
     name: "JCK Las Vegas",
     city: "Las Vegas, NV",
     venue: "The Venetian Expo",
@@ -66,6 +72,7 @@ export const shows = [
   },
   {
     id: "leading-summer",
+    logo: "leading.png",
     name: "Leading Jewelers Guild Summer Show",
     city: "Irvine, CA",
     start: "2027-07-09",
@@ -75,6 +82,7 @@ export const shows = [
   },
   {
     id: "rjo-summer",
+    logo: "rjo.svg",
     name: "RJO Summer Buying Show",
     city: "Kansas City, MO",
     venue: "Kansas City Convention Center",
@@ -85,6 +93,7 @@ export const shows = [
   },
   {
     id: "ijo-summer",
+    logo: "ijo.svg",
     name: "IJO Summer Conference",
     city: "National Harbor, MD",
     venue: "Gaylord National Resort",
@@ -95,6 +104,7 @@ export const shows = [
   },
   {
     id: "centurion-summer",
+    logo: "centurion.webp",
     name: "Centurion Summer",
     city: "Orlando, FL",
     venue: "The Ritz-Carlton Orlando, Grande Lakes",

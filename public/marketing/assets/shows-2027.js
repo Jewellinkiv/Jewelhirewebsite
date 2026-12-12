@@ -24,6 +24,9 @@ for (const row of document.querySelectorAll("article")) {
       );
     }
     show = row.id;
+    dialog.querySelector(".show-logo").replaceChildren(
+      row.querySelector(".show-logo img").cloneNode(),
+    );
     dialog.querySelector("#title").textContent =
       row.querySelector("h2").textContent;
     dialog.querySelector("#place").textContent =
