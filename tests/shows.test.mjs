@@ -1,4 +1,5 @@
 import test from "node:test";
+import { access } from "node:fs/promises";
 import assert from "node:assert/strict";
 import { createHmac } from "node:crypto";
 import { brand, origin } from "../functions/_lib/shows/brand.mjs";
@@ -136,4 +137,22 @@ test("disabled, failed and missing receipts never show success, retries keep one
   }
   assert.equal(ids.length, 6);
   assert.equal(new Set(ids).size, 1);
+});
+
+test("all ten listings display the right local organizer logo", async () => {
+  const html = await schedule(now).text();
+  const logos = {
+    centurion: "centurion.webp",
+    rjo: "rjo.svg",
+    ijo: "ijo.svg",
+    leading: "leading.png",
+    jck: "jck.png",
+    luxury: "luxury.png",
+  };
+  for (const show of shows) {
+    const file = logos[show.id.split("-")[0]];
+    const listing = html.split(`<article id="${show.id}">`)[1].split("</article>")[0];
+    assert.ok(listing.includes(`src="/marketing/assets/show-logos/${file}"`));
+    await access(new URL(`../public/marketing/assets/show-logos/${file}`, import.meta.url));
+  }
 });

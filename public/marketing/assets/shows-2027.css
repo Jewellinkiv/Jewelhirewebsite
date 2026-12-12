@@ -107,18 +107,54 @@ p {
 }
 article {
   display: grid;
-  grid-template-columns: 17% 1fr auto;
+  grid-template-columns: 17% minmax(0, 1fr) auto;
   align-items: center;
   gap: 16px;
   padding: 30px 0;
   border-bottom: 1px solid #dce3ef;
+}
+.show-logo {
+  display: grid;
+  place-items: center;
+  grid-template: 100% / 100%;
+  width: min(100%, 162px);
+  height: 82px;
+}
+.show-logo img {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  object-fit: contain;
+}
+.show-logo:has(img[src$="jck.png"], img[src$="luxury.png"]) {
+  background: #102142;
+  padding: 15px;
+  border-radius: 10px;
+}
+.show-logo:has(img[src$="luxury.png"]) {
+  background: #392622;
+}
+.request-heading {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding-right: 36px;
+}
+.request-heading .show-logo {
+  width: 104px;
+  height: 48px;
+}
+.request-heading .show-logo:has(img[src$=".png"]:not([src$="leading.png"])) {
+  padding: 9px;
 }
 article:target {
   background: #f3f7ff;
 }
 .date {
   color: var(--accent);
-  font-size: 19px;
+  margin-bottom: 4px;
+  font-size: 16px;
   font-weight: 650;
   letter-spacing: -0.03em;
 }
@@ -239,16 +275,14 @@ form button {
 }
 @media (max-width: 850px) {
   article {
-    grid-template-columns: 1fr auto;
-    gap: 5px 14px;
+    grid-template-columns: 125px 1fr;
+    gap: 16px 24px;
+    padding: 24px 0;
   }
   article button,
   article small {
     grid-column: 2;
-    grid-row: 1/3;
-  }
-  .date {
-    font-size: 16px;
+    justify-self: start;
   }
   .hero .wrap > div {
     width: 72%;
@@ -292,14 +326,44 @@ form button {
     font-size: 16px;
   }
   article {
-    display: block;
-    padding: 24px 0;
+    grid-template-columns: 1fr 116px;
+    gap: 12px;
   }
-  article h2 {
-    margin-top: 6px;
+  article .show-logo {
+    grid-column: 2;
+    grid-row: 1;
+    height: 56px;
+  }
+  .details {
+    display: contents;
+  }
+  .date {
+    grid-column: 1;
+    grid-row: 1;
+    margin: 0;
+  }
+  .details h2,
+  .details p,
+  .details a,
+  article button,
+  article small {
+    grid-column: 1 / -1;
+  }
+  .details p,
+  .details h2 {
+    margin: 0;
+  }
+  .request-heading {
+    gap: 8px;
+    padding-right: 39px;
+  }
+  .request-heading .show-logo {
+    width: 90px;
+    height: 44px;
+    flex-shrink: 0;
   }
   article button {
-    margin-top: 16px;
+    margin-top: 2px;
     width: 100%;
   }
   article small {
