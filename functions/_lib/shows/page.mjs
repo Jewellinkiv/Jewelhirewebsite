@@ -49,7 +49,7 @@ export function schedule(now = new Date()) {
  <header><div class="wrap"><a href="/" class="brand"><img src="${logo}" alt="${name} home"></a>
  <nav><a href="/">Home</a><a href="${demo}">Explore ${name} <span aria-hidden="true">→</span></a></nav></div></header>
  <main><section class="hero"><div class="wrap"><div>
- <strong>2027 trade shows</strong><h1>Meet ${name} in person.</h1>
+ <strong>2027 trade shows</strong><h1>Meet the Team in person.</h1>
  <p>${pitch} Choose a show below to request a one-on-one appointment.</p>
  </div>${gem()}</div></section>
  <div class="wrap"><noscript>Please enable JavaScript to request an appointment or email support@jewellink.com.</noscript>
