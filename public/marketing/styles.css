@@ -218,3 +218,17 @@ h3 { font-size: 1.28rem; font-weight: 800; line-height: 1.1; margin-bottom: 12px
 }
 
 .overview-section + .guided-demo-band { margin-top: clamp(48px, 6vw, 76px); }
+
+.site-header { column-gap: 20px; }
+.site-header .header-actions { flex-shrink: 0; }
+@media (min-width: 801px) and (max-width: 1360px) {
+  .main-nav { margin-left: 0; gap: 14px; }
+}
+@media (min-width: 801px) and (max-width: 1100px) {
+  .main-nav { display: none; }
+  .menu-toggle { display: block; }
+  .header-actions { margin-left: auto; }
+  .site-header.nav-open .main-nav { background: #f8faff; display: flex; flex-direction: column; gap: 0; left: 0; padding: 12px 28px; position: absolute; top: 80px; width: 100%; }
+  .site-header.nav-open .main-nav a { padding-block: 11px; }
+}
+.site-header.nav-open .main-nav { max-height: calc(100dvh - 80px); overflow-y: auto; }
