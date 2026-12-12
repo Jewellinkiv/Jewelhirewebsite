@@ -26,7 +26,7 @@ if(config.key!=='jewelhire'){
 for(const file of ['journal.css','journal-icon.svg'])await cp(file,resolve(out,file));
 await cp('journal-assets',resolve(out,'journal-assets'),{recursive:true});
 await writeFile(resolve(out,'robots.txt'),`User-agent: *\nAllow: /\n\nSitemap: ${config.origin}/sitemap.xml\n`);
-await writeFile(resolve(out,'_routes.json'),JSON.stringify({version:1,include:['/','/blog','/blog/*','/sitemap.xml','/llms.txt','/api/*'],exclude:[]},null,2)+'\n');
+await writeFile(resolve(out,'_routes.json'),JSON.stringify({version:1,include:['/','/shows','/shows/','/blog','/blog/*','/sitemap.xml','/llms.txt','/api/*'],exclude:[]},null,2)+'\n');
 // A real 404 prevents static SPA fallbacks from exposing unrelated pages at private source paths.
 await writeFile(resolve(out,'404.html'),'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page not found</title></head><body><h1>Page not found</h1><p><a href="/blog/">Explore the journal</a></p></body></html>');
 console.log(`Built ${config.name}: ${articles.length} new articles in the private Worker, ${legacy.length} preserved archive entries. Public output: dist/.`);
