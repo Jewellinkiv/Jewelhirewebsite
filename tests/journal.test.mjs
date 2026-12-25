@@ -75,7 +75,7 @@ test('build keeps future source and private Worker data out of public assets',as
 
 
 test('holiday Journal editions have public photos, attribution, working discovery and fictional store examples',async()=>{
- assert.equal(holiday.length,config.key==='jewellink'?2:1);
+ assert.equal(holiday.length,config.key==='jewellink'?4:3);
  assert.equal(new Set(allArticles.map(a=>a.slug)).size,allArticles.length);
  for(const a of holiday){
   assert.equal(a.status,'published');assert.ok(a.body.split(/\s+/).length>=500);
